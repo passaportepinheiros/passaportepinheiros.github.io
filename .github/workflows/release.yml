@@ -46,7 +46,7 @@ jobs:
 
             - name: Create semantic version tag
               id: release
-              uses: zero-release/zero-release@v1.2.2
+              uses: zero-release/zero-release@v1.3.0
               with:
                   branches: main
                   plugins: release-notes
